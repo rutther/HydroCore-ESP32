@@ -1,0 +1,156 @@
+[
+  [
+    "scope",
+    [
+      "--long"
+    ],
+    "1024 25 idle\n1024 3020 sample\n222 404 four\n222 478 five\n226 82 page2\n226 149 six\n226 234 seven\n226 320 eight\n226 405 nine\n226 480 ten\n1024 25 idle10\n1024 3020 sample10\n402 78 replay\n475 301 pin\n765 301 move\n408 301 left\n965 301 right\n170 80 first\n730 301 again\n730 301 clear\n315 73 resume\n-110 220 zoom\n2820 466 slide\n947 78 popup\n"
+  ],
+  [
+    "pressure",
+    [
+      "--pressure"
+    ],
+    "223 388 v4\n223 477 v5\n230 80 page\n224 149 v6\n224 233 v7\n224 320 v8\n224 402 v9\n224 490 v10\n510 76 span\n706 351 months\n-179 90 dense\n485 337 cursor\n62 78 overlay\n875 80 close\n"
+  ],
+  [
+    "review",
+    [],
+    "226 144 toggle\n228 82 page2\n239 573 board\n96 163 sensors\n912 204 edit\n730 487 back\n93 227 sampling\n932 203 plan\n335 321 uncheck\n912 483 saved\n112 290 outputs\n442 570 diagnostics\n924 563 settings\n84 570 return\n"
+  ],
+  [
+    "holdMany",
+    [
+      "--proof-live",
+      "--bus-many"
+    ],
+    "732 561 plans\n892 79 stop\n892 79 review\n155 502 resumed\n"
+  ],
+  [
+    "reboot",
+    [
+      "--reboot"
+    ],
+    "732 561 cold\n892 79 fail\n887 81 saved\n887 81 review_resume\n155 368 resume\n"
+  ],
+  [
+    "defaultdiag",
+    [],
+    "414 568 debug\n930 128 wire\n810 491 back\n509 84 library\n416 350 ph\n708 115 params\n708 115 bounce\n570 163 p2\n570 163 p3\n570 163 p4\n885 114 list\n341 286 ec\n720 116 more\n"
+  ],
+  [
+    "manual",
+    [
+      "--outputs"
+    ],
+    "426 564 diag\n221 443 select\n300 179 channel\n690 349 minute\n829 489 check\n197 488 running\n197 488 repeated\n1024 10000 ten\n595 461 stopped\n1026 12 readStop\n651 490 reset\n414 352 duration\n826 499 review\n196 486 again\n1024 10000 elapsed\n625 492 back\n583 182 nc\n"
+  ],
+  [
+    "longnames",
+    [
+      "--combo",
+      "--name-stress"
+    ],
+    "750 562 plans\n920 150 edit\n889 79 enable\n911 485 review\n445 536 back\n724 487 cancel\n927 441 daily\n130 78 keyboard\n862 63 return\n734 486 exit\n701 81 drill\n762 107 switch\n"
+  ],
+  [
+    "serialmax",
+    [
+      "--combo"
+    ],
+    "750 562 plans\n920 150 edit\n328 368 group\n748 103 serial\n493 418 wait\n608 207 three\n615 269 six\n510 391 z\n510 391 zz\n576 510 set\n747 484 choose\n887 80 enable\n913 490 review\n670 540 save\n"
+  ],
+  [
+    "combo",
+    [
+      "--combo"
+    ],
+    "750 562 plans\n920 150 edit\n885 81 enable\n910 488 review\n910 488 repeated\n445 540 revise\n910 487 again\n678 540 saved\n920 150 reopen\n910 488 update\n681 540 done"
+  ],
+  [
+    "install",
+    [
+      "--empty"
+    ],
+    "527 334 setup\n869 79 add\n495 195 brands\n350 294 models\n350 356 ph\n357 311 pad\n620 367 nine\n621 407 confirm\n477 485 check_sensor\n510 401 close_trial\n911 487 too_soon\n1026 12 read_form\n911 487 sensor_ok\n106 295 ports\n932 181 k1\n432 149 pump\n449 226 no\n561 301 interlock\n915 485 bound\n425 572 diagnostics\n140 448 check\n892 153 wrong_contact\n420 153 allowed\n420 153 blocked\n895 67 close_check\n591 572 actions\n442 158 create\n259 151 channel\n301 292 seconds\n492 210 two\n544 504 accept\n917 483 stored\n320 160 single\n575 259 permitted\n742 490 act\n742 490 repeated_start\n224 490 next\n707 259 blocked_mid\n575 258 reset_di\n751 490 restart_action\n564 490 manual_stop\n743 490 try_again\n392 490 finished\n392 490 repeated_end\n800 101 quit_action\n732 561 plans\n923 150 create_rule\n91 266 sources\n324 168 condition\n543 211 trip\n489 325 eight\n544 504 high\n798 212 recovery\n370 325 seven\n636 387 decimal\n492 279 five\n544 504 low\n403 376 combinations\n330 160 pick\n752 483 chosen\n879 83 enable\n910 485 review_plan\n910 485 repeated\n678 414 scheduled\n723 86 drill\n425 183 armed\n314 327 fire\n296 526 still\n558 173 halt\n427 177 cool\n494 339 restored\n814 527 ready_again\n314 332 refire\n110 533 fail\n108 48 exit\n892 79 stop\n887 81 review_resume\n155 368 resume\n536 86 decisions\n565 73 refresh_decisions\n895 70 close_log\n240 573 access\n100 169 instruments\n945 209 edit\n462 317 changed_address\n921 489 refused\n"
+  ],
+  [
+    "light",
+    [],
+    "932 570 settings\n669 90 open\n468 208 adjust\n428 323 one\n264 436 preview\n736 439 wake\n737 438 saved\n675 83 verify\n721 210 maximum\n206 210 minimum\n582 438 cancel\n666 88 reopen\n"
+  ],
+  [
+    "lease",
+    [
+      "--radio",
+      "--suspended"
+    ],
+    "910 566 settings\n114 222 paused\n531 310 again\n326 392 shared\n1025 10 renewal\n1025 11 changed\n326 392 reopened\n1025 0 lost\n1025 11 restored\n326 392 third\n1025 1 detached\n1025 10 late\n"
+  ],
+  [
+    "manycards",
+    [
+      "--limits",
+      "--long"
+    ],
+    "229 79 second\n218 399 nine\n222 477 ten\n402 78 replay\n229 79 third\n475 300 cursor\n229 79 fourth\n168 79 again\n"
+  ],
+  [
+    "identity",
+    [],
+    "920 564 settings\n843 86 begin\n848 158 empty\n877 108 required\n151 414 s\n471 414 h\n553 347 u\n631 349 i\n890 110 unfinished\n185 227 word\n89 103 location\n76 290 floor\n890 108 saved\n886 84 again\n855 153 erased\n914 44 cancel\n84 567 home_after\n239 571 board\n92 224 sampling\n927 201 plan\n335 321 uncheck\n906 484 saved_plan\n82 571 home_final\n"
+  ],
+  [
+    "curveTen",
+    [
+      "--long",
+      "--split-csv"
+    ],
+    "222 404 four\n222 478 five\n226 82 page2\n226 149 six\n226 234 seven\n226 320 eight\n226 405 nine\n226 477 ten\n402 78 past\n909 77 options\n305 460 export\n730 397 raw\n768 515 write\n"
+  ],
+  [
+    "bandLive",
+    [
+      "--long"
+    ],
+    "936 78 options\n502 331 full\n425 31 select\n2650 620 short\n2200 873 ready\n939 25 cancel\n928 25 again\n"
+  ],
+  [
+    "wiremax",
+    [
+      "--limits"
+    ],
+    "442 570 diagnostics\n942 497 last\n"
+  ],
+  [
+    "limits",
+    [
+      "--limits"
+    ],
+    "229 79 second\n218 399 nine\n222 477 ten\n229 79 third\n226 155 refused\n241 564 board\n87 221 sampling\n919 497 final\n917 338 edit\n"
+  ],
+  [
+    "faults",
+    [
+      "--faults"
+    ],
+    "928 568 status\n105 217 download\n"
+  ],
+  [
+    "lowspace",
+    [
+      "--low-space",
+      "--radio"
+    ],
+    "250 567 access\n93 227 sampling\n932 203 plan\n830 193 slower\n720 486 cancel\n929 566 settings\n103 292 options\n351 450 refused\n866 462 blank\n866 290 lan"
+  ],
+  [
+    "manyPeak",
+    [
+      "--combo",
+      "--repeat-max",
+      "--different"
+    ],
+    "750 562 plans\n920 150 edit\n328 368 group\n285 421 wait\n583 69 cancel\n1026 12 ready\n747 484 choose\n887 80 enable\n913 490 review"
+  ]
+]

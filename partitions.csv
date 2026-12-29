@@ -1,0 +1,6 @@
+# Name, Type, SubType, Offset, Size
+nvs, data, nvs, 0x11000, 0xd000
+otadata, data, ota, 0x1e000, 0x2000
+ota_0, app, ota_0, 0x20000, 12M
+ota_1, app, ota_1, , 12M
+coredump, data, coredump, , 256K

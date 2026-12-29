@@ -1,0 +1,12 @@
+222 404 four
+222 478 five
+226 82 page2
+402 78 replay
+-100 954 zoom
+410 335 cursor
+225 149 add
+225 149 remove
+170 80 first
+226 82 again
+315 73 real
+410 335 recent

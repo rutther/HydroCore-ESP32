@@ -1,0 +1,8 @@
+527 334 setup
+869 79 add
+495 195 brands
+350 320 vendor
+1024 600 wait
+575 325 choose
+1024 400 stable
+902 280 detail

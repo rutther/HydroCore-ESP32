@@ -1,0 +1,11 @@
+253 568 board
+896 168 discover
+108 92 again
+1024 240 settled
+896 274 inputs
+1024 240 entered
+108 92 guarded
+888 85 dismiss
+1024 240 settled2
+896 380 output
+1024 240 entered2

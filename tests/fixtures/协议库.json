@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": 8, "vendor": "演练设备", "model": "PT-01", "name": "压力表",
+      "function": 4, "first": 300, "order": "ABCD",
+      "fields": [
+        {"key":"pressure","label":"压力","unit":"kPa","register":300,"type":"u16","scale":0.1},
+        {"key":"temp","label":"温度","unit":"°C","register":301,"type":"i16","scale":0.1}
+      ]
+    },
+    {
+      "id": 9, "vendor": "演练设备", "model": "FM-02", "name": "流量表",
+      "function": 3, "first": 20, "order": "CDAB",
+      "fields": [
+        {"key":"flow","label":"流量","unit":"L/min","register":20,"type":"float"}
+      ]
+    }
+  ]
+}
